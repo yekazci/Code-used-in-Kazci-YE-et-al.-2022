@@ -1,4 +1,9 @@
-This repository contains the data visualisation script used for nerve diameter analysis of heart images included in Kazci YE. et al., 2022. 
+This repository contains the data visualisation script used for nerve diameter analysis of heart images in Kazci YE. et al., 2022. :
+
+Yusuf Enes Kazci, Sevilay Sahoglu Goktas, Mehmet Serif Aydin, Behnaz Karadogan, Aylin Nebol, Mehmet Ugurcan Turhan, Gurkan Ozturk, Esra Cagavi,
+Anatomical characterization of vagal nodose afferent innervation and ending morphologies at the murine heart using a transgenic approach,
+Autonomic Neuroscience, Volume 242, 2022, 103019, ISSN 1566-0702,
+https://doi.org/10.1016/j.autneu.2022.103019.
 
 Maximum projection images produced from the whole heart z-stacks were processed in neuTube 1.0 software.
 

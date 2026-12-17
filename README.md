@@ -1,4 +1,4 @@
-This repository contains the data visualisation script used for nerve diameter analysis of heart images in Kazci YE. et al., 2022. :
+This repository contains the data visualisation script used for nerve diameter analysis of heart images in our following article:
 
 Yusuf Enes Kazci, Sevilay Sahoglu Goktas, Mehmet Serif Aydin, Behnaz Karadogan, Aylin Nebol, Mehmet Ugurcan Turhan, Gurkan Ozturk, Esra Cagavi,
 Anatomical characterization of vagal nodose afferent innervation and ending morphologies at the murine heart using a transgenic approach,
